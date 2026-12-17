@@ -304,7 +304,7 @@ export function FaqAndContactSection({ preselectedTopic }: FaqAndContactSectionP
                 Questions about AiMS?
               </h2>
               <p className="mt-4 text-sm leading-6 text-[#57534E]">
-                Learn more about how Advance Integrated Management System fits retail, restaurant,
+                Learn more about how Advance Inventory Management System fits retail, restaurant,
                 bakery, and multi-branch operations.
               </p>
               <a

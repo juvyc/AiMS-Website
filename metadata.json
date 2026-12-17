@@ -1,6 +1,6 @@
 {
   "name": "AiMS by Awonsa",
-  "description": "Advance Integrated Management System (AiMS) connects Point of Sale, inventory, purchasing, restaurant kitchen workflows, bakery production insights, HRMS, and multi-branch visibility in one platform.",
+  "description": "Advance Inventory Management System (AiMS) connects Point of Sale, inventory, purchasing, restaurant kitchen workflows, bakery production insights, HRMS, and multi-branch visibility in one platform.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

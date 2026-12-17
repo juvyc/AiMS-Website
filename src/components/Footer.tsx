@@ -11,7 +11,7 @@ export function Footer() {
               AiMS<span className="text-[#FCAF3B]">.</span>
             </a>
             <p className="mt-3 max-w-sm text-sm leading-6 text-[#57534E]">
-              Advance Integrated Management System by Awonsa. Practical business software connecting
+              Advance Inventory Management System by Awonsa. Practical business software connecting
               sales, inventory, purchasing, kitchen workflows, bakery production, HRMS, and
               multi-branch reporting.
             </p>
@@ -65,7 +65,7 @@ export function Footer() {
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[#E7E5E4] pt-6 text-xs text-[#78716C]">
           <p>© 2026 Awonsa. All rights reserved.</p>
-          <p>AiMS — Advance Integrated Management System</p>
+          <p>AiMS — Advance Inventory Management System</p>
         </div>
       </div>
     </footer>

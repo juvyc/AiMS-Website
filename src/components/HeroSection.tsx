@@ -70,7 +70,7 @@ export function HeroSection({ onSelectWorkflow, onDiscussAims }: HeroSectionProp
         <div className="grid grid-cols-1 items-end gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7">
             <p className="text-xs font-semibold tracking-wide text-[#FCAF3B]">
-              Advance Integrated Management System · By Awonsa
+              Advance Inventory Management System · By Awonsa
             </p>
             <h1 className="mt-4 max-w-2xl text-[clamp(2.5rem,4.8vw,4.25rem)] font-bold leading-[1.03] tracking-tight text-white">
               One system. <span className="text-[#FCAF3B]">Your entire business.</span>

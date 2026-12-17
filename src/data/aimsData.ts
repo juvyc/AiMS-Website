@@ -247,7 +247,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'What does AiMS stand for?',
     answer:
-      'AiMS stands for Advance Integrated Management System. Developed by Awonsa, it brings essential business operations—POS, inventory, purchasing, HR, financial tracking, and reporting—into one connected platform.',
+      'AiMS stands for Advance Inventory Management System. Developed by Awonsa, it brings essential business operations—POS, inventory, purchasing, HR, financial tracking, and reporting—into one connected platform.',
   },
   {
     question: 'What types of businesses can use AiMS?',
