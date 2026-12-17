@@ -8,7 +8,7 @@ export function Footer() {
               href="#top"
               className="font-[family-name:var(--font-display)] text-2xl font-bold tracking-tight text-[#171412]"
             >
-              AiMS<span className="text-[#EA580C]">.</span>
+              AiMS<span className="text-[#FCAF3B]">.</span>
             </a>
             <p className="mt-3 max-w-sm text-sm leading-6 text-[#57534E]">
               Advance Integrated Management System by Awonsa. Practical business software connecting
@@ -21,22 +21,22 @@ export function Footer() {
             <p className="text-xs font-semibold text-[#171412]">AiMS Product</p>
             <ul className="mt-3 space-y-2 text-sm text-[#57534E]">
               <li>
-                <a href="#overview" className="hover:text-[#C2410C]">
+                <a href="#overview" className="hover:text-[#9A5B00]">
                   Overview
                 </a>
               </li>
               <li>
-                <a href="#modules" className="hover:text-[#C2410C]">
+                <a href="#modules" className="hover:text-[#9A5B00]">
                   Core Modules
                 </a>
               </li>
               <li>
-                <a href="#workflows" className="hover:text-[#C2410C]">
+                <a href="#workflows" className="hover:text-[#9A5B00]">
                   Industry Workflows
                 </a>
               </li>
               <li>
-                <a href="#faq" className="hover:text-[#C2410C]">
+                <a href="#faq" className="hover:text-[#9A5B00]">
                   FAQs
                 </a>
               </li>
@@ -49,13 +49,13 @@ export function Footer() {
               Technology · Digital Growth · Business Support
             </p>
             <p className="mt-3 text-sm text-[#57534E]">
-              <a href="mailto:hello@awonsa.com" className="hover:text-[#C2410C]">
+              <a href="mailto:hello@awonsa.com" className="hover:text-[#9A5B00]">
                 hello@awonsa.com
               </a>
               <span className="mx-2 text-[#A8A29E]" aria-hidden="true">
                 ·
               </span>
-              <a href="tel:+630866281736" className="font-mono text-xs hover:text-[#C2410C]">
+              <a href="tel:+630866281736" className="font-mono text-xs hover:text-[#9A5B00]">
                 +63 086 628 1736
               </a>
             </p>

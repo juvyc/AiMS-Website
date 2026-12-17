@@ -5,12 +5,11 @@
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --color-aims-orange: #EA580C;
-  --color-aims-orange-dark: #C2410C;
-  --color-aims-orange-deep: #9A3412;
-  --color-aims-orange-vivid: #F97316;
-  --color-aims-orange-soft: #FB923C;
-  --color-aims-orange-tint: #FFF7ED;
+  --color-aims-orange: #FCAF3B;
+  --color-aims-orange-hover: #D99520;
+  --color-aims-orange-ink: #9A5B00;
+  --color-aims-orange-soft: #FFD58A;
+  --color-aims-orange-tint: #FFF9ED;
   --color-aims-ink: #171412;
   --color-aims-obsidian: #0C0A09;
   --color-aims-surface: #171412;

@@ -154,17 +154,17 @@ export function InteractiveWorkflowsSection({
       id="workflows"
       className="relative scroll-mt-20 overflow-hidden bg-[#0C0A09] py-20 text-white lg:py-24"
     >
-      {/* Subtle ambient orange depth at top edge */}
+      {/* Subtle ambient #FCAF3B warmth at top edge */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-[radial-gradient(ellipse_65%_50%_at_50%_0%,rgba(249,115,22,0.12),transparent)]"
+        className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-[radial-gradient(ellipse_65%_50%_at_50%_0%,rgba(252,175,59,0.12),transparent)]"
       />
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         {/* Section Header + Interactive Tab Switcher */}
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold tracking-wide text-[#FB923C]">
+            <p className="text-xs font-semibold tracking-wide text-[#FCAF3B]">
               Industry Workflows &amp; Operational Modules
             </p>
             <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl">
@@ -190,9 +190,9 @@ export function InteractiveWorkflowsSection({
                   role="tab"
                   aria-selected={isSelected}
                   onClick={() => onTabChange(tab.id)}
-                  className={`rounded-xl px-4 py-2 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FB923C] sm:text-sm ${
+                  className={`rounded-xl px-4 py-2 text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FCAF3B] sm:text-sm ${
                     isSelected
-                      ? 'bg-[#EA580C] text-white'
+                      ? 'bg-[#FCAF3B] text-[#171412]'
                       : 'text-stone-300 hover:bg-white/5 hover:text-white'
                   }`}
                 >
@@ -208,7 +208,7 @@ export function InteractiveWorkflowsSection({
           <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch">
             <div className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#171412] p-7 lg:col-span-5">
               <div>
-                <p className="text-xs font-semibold tracking-wide text-[#FB923C]">
+                <p className="text-xs font-semibold tracking-wide text-[#FCAF3B]">
                   Restaurant Operations
                 </p>
                 <h3 className="mt-2 text-2xl font-bold tracking-tight text-white">
@@ -252,9 +252,9 @@ export function InteractiveWorkflowsSection({
                     className="h-48 w-full object-cover"
                   />
                 ) : (
-                  <div className="flex h-48 items-center justify-center bg-[#26160D] p-6 text-center">
+                  <div className="flex h-48 items-center justify-center bg-[#261D0D] p-6 text-center">
                     <div>
-                      <Utensils className="mx-auto h-7 w-7 text-[#F97316]" aria-hidden="true" />
+                      <Utensils className="mx-auto h-7 w-7 text-[#FCAF3B]" aria-hidden="true" />
                       <p className="mt-2 text-xs text-stone-300">
                         Waiter · Kitchen Display · Customer Queue
                       </p>
@@ -278,7 +278,7 @@ export function InteractiveWorkflowsSection({
                   <button
                     type="button"
                     onClick={resetOrders}
-                    className="inline-flex items-center gap-1.5 rounded-xl border border-white/15 px-3 py-1.5 text-xs font-medium text-stone-200 transition-colors hover:border-[#F97316] hover:text-white"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-white/15 px-3 py-1.5 text-xs font-medium text-stone-200 transition-colors hover:border-[#FCAF3B] hover:text-white"
                   >
                     <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
                     <span>Reset Sample</span>
@@ -288,11 +288,11 @@ export function InteractiveWorkflowsSection({
                 {/* Flow Stepper */}
                 <div className="mt-5 grid grid-cols-3 gap-3 text-center text-xs">
                   <div className="rounded-xl border border-white/10 bg-[#0C0A09] px-3 py-2.5">
-                    <span className="font-semibold text-[#FDBA74]">1. Waiter</span>
+                    <span className="font-semibold text-[#FFD58A]">1. Waiter</span>
                     <p className="mt-0.5 text-stone-400">Order captured</p>
                   </div>
-                  <div className="rounded-xl border border-[#EA580C]/60 bg-[#EA580C]/15 px-3 py-2.5">
-                    <span className="font-semibold text-[#FB923C]">2. Kitchen</span>
+                  <div className="rounded-xl border border-[#FCAF3B]/60 bg-[#FCAF3B]/15 px-3 py-2.5">
+                    <span className="font-semibold text-[#FCAF3B]">2. Kitchen</span>
                     <p className="mt-0.5 text-stone-300">Active prep tickets</p>
                   </div>
                   <div className="rounded-xl border border-white/10 bg-[#0C0A09] px-3 py-2.5">
@@ -306,9 +306,9 @@ export function InteractiveWorkflowsSection({
                   {orders.map((order) => {
                     const statusStyle =
                       order.status === 'Ready'
-                        ? 'border-[#F97316] bg-[#EA580C]/20 text-[#FDBA74]'
+                        ? 'border-[#FCAF3B] bg-[#FCAF3B]/20 text-[#FFD58A]'
                         : order.status === 'Preparing'
-                          ? 'border-[#FB923C]/40 bg-[#FB923C]/10 text-[#FB923C]'
+                          ? 'border-[#FCAF3B]/40 bg-[#FCAF3B]/10 text-[#FCAF3B]'
                           : 'border-white/20 bg-[#0C0A09] text-stone-200';
 
                     return (
@@ -316,7 +316,7 @@ export function InteractiveWorkflowsSection({
                         key={order.id}
                         type="button"
                         onClick={() => cycleOrderStatus(order.id)}
-                        className="flex flex-col justify-between rounded-2xl border border-white/15 bg-[#0C0A09] p-4 text-left transition-colors duration-150 hover:border-[#F97316] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FB923C]"
+                        className="flex flex-col justify-between rounded-2xl border border-white/15 bg-[#0C0A09] p-4 text-left transition-colors duration-150 hover:border-[#FCAF3B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FCAF3B]"
                       >
                         <div className="flex items-center justify-between gap-2">
                           <span className="font-mono text-base font-semibold tabular-nums text-white">
@@ -329,7 +329,7 @@ export function InteractiveWorkflowsSection({
                         <p className="mt-2 text-sm text-stone-200">{order.items}</p>
                         <div className="mt-3 flex items-center justify-between text-xs text-stone-400">
                           <span>{order.table}</span>
-                          <span className="text-[#FB923C]">Click to update</span>
+                          <span className="text-[#FCAF3B]">Click to update</span>
                         </div>
                       </button>
                     );
@@ -343,7 +343,7 @@ export function InteractiveWorkflowsSection({
                   </p>
                   <div className="mt-3 grid grid-cols-2 gap-4 text-sm">
                     <div>
-                      <p className="text-xs text-[#FDBA74]">Preparing</p>
+                      <p className="text-xs text-[#FFD58A]">Preparing</p>
                       <p className="mt-1 font-mono text-sm tabular-nums text-white">
                         {orders
                           .filter((o) => o.status === 'Preparing' || o.status === 'New order')
@@ -352,7 +352,7 @@ export function InteractiveWorkflowsSection({
                       </p>
                     </div>
                     <div>
-                      <p className="text-xs text-[#FB923C]">Ready for Pickup</p>
+                      <p className="text-xs text-[#FCAF3B]">Ready for Pickup</p>
                       <p className="mt-1 font-mono text-sm font-semibold tabular-nums text-white">
                         {orders
                           .filter((o) => o.status === 'Ready')
@@ -371,7 +371,7 @@ export function InteractiveWorkflowsSection({
                 <button
                   type="button"
                   onClick={() => onDiscussWorkflow('Restaurant & Kitchen Operations')}
-                  className="text-xs font-semibold text-[#FB923C] hover:text-[#FDBA74]"
+                  className="text-xs font-semibold text-[#FCAF3B] hover:text-[#FFD58A]"
                 >
                   Discuss restaurant setup →
                 </button>
@@ -385,7 +385,7 @@ export function InteractiveWorkflowsSection({
           <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch">
             <div className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#171412] p-7 lg:col-span-5">
               <div>
-                <p className="text-xs font-semibold tracking-wide text-[#FB923C]">
+                <p className="text-xs font-semibold tracking-wide text-[#FCAF3B]">
                   Bakery Management
                 </p>
                 <h3 className="mt-2 text-2xl font-bold tracking-tight text-white">
@@ -422,9 +422,9 @@ export function InteractiveWorkflowsSection({
                     className="h-48 w-full object-cover"
                   />
                 ) : (
-                  <div className="flex h-48 items-center justify-center bg-[#26160D] p-6 text-center">
+                  <div className="flex h-48 items-center justify-center bg-[#261D0D] p-6 text-center">
                     <div>
-                      <ChefHat className="mx-auto h-7 w-7 text-[#F97316]" aria-hidden="true" />
+                      <ChefHat className="mx-auto h-7 w-7 text-[#FCAF3B]" aria-hidden="true" />
                       <p className="mt-2 text-xs text-stone-300">
                         Production Insights · Cost &amp; Margin Tracking
                       </p>
@@ -455,7 +455,7 @@ export function InteractiveWorkflowsSection({
                       onClick={() => setSelectedBatchId(batch.id)}
                       className={`rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors ${
                         selectedBatchId === batch.id
-                          ? 'border-[#EA580C] bg-[#EA580C] text-white'
+                          ? 'border-[#FCAF3B] bg-[#FCAF3B] text-[#171412]'
                           : 'border-white/15 bg-[#0C0A09] text-stone-300 hover:border-white/35'
                       }`}
                     >
@@ -479,12 +479,12 @@ export function InteractiveWorkflowsSection({
                   </div>
                   <div className="rounded-2xl border border-white/10 bg-[#0C0A09] p-4">
                     <p className="text-xs text-stone-400">Revenue potential</p>
-                    <p className="mt-1 font-mono text-lg font-semibold tabular-nums text-[#FDBA74]">
+                    <p className="mt-1 font-mono text-lg font-semibold tabular-nums text-[#FFD58A]">
                       ₱{activeBatch.revenuePotential.toLocaleString()}
                     </p>
                   </div>
-                  <div className="rounded-2xl border border-[#EA580C]/50 bg-[#EA580C]/15 p-4">
-                    <p className="text-xs text-[#FDBA74]">Estimated margin</p>
+                  <div className="rounded-2xl border border-[#FCAF3B]/50 bg-[#FCAF3B]/15 p-4">
+                    <p className="text-xs text-[#FFD58A]">Estimated margin</p>
                     <p className="mt-1 font-mono text-lg font-semibold tabular-nums text-white">
                       {marginPct}%
                     </p>
@@ -509,7 +509,7 @@ export function InteractiveWorkflowsSection({
                     />
                     <div
                       style={{ width: `${100 - costRatioPct}%` }}
-                      className="bg-[#F97316] transition-all duration-200"
+                      className="bg-[#FCAF3B] transition-all duration-200"
                       title="Estimated margin"
                     />
                   </div>
@@ -532,7 +532,7 @@ export function InteractiveWorkflowsSection({
                 <button
                   type="button"
                   onClick={() => onDiscussWorkflow('Bakery Production Insights')}
-                  className="text-xs font-semibold text-[#FB923C] hover:text-[#FDBA74]"
+                  className="text-xs font-semibold text-[#FCAF3B] hover:text-[#FFD58A]"
                 >
                   Discuss bakery setup →
                 </button>
@@ -548,10 +548,10 @@ export function InteractiveWorkflowsSection({
             <div className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#171412] p-7 lg:col-span-6">
               <div>
                 <div className="flex items-center justify-between">
-                  <p className="text-xs font-semibold tracking-wide text-[#FB923C]">
+                  <p className="text-xs font-semibold tracking-wide text-[#FCAF3B]">
                     Financial Activity
                   </p>
-                  <Wallet className="h-5 w-5 text-[#F97316]" aria-hidden="true" />
+                  <Wallet className="h-5 w-5 text-[#FCAF3B]" aria-hidden="true" />
                 </div>
                 <h3 className="mt-2 text-2xl font-bold tracking-tight text-white">
                   Keep cash activity and customer balances organized.
@@ -593,14 +593,14 @@ export function InteractiveWorkflowsSection({
               <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/15 bg-[#0C0A09] p-4">
                 <div>
                   <p className="text-xs text-stone-400">Sample Customer Credit Balance</p>
-                  <p className="mt-0.5 font-mono text-xl font-semibold tabular-nums text-[#FDBA74]">
+                  <p className="mt-0.5 font-mono text-xl font-semibold tabular-nums text-[#FFD58A]">
                     ₱{creditBalance.toLocaleString()}
                   </p>
                 </div>
                 <button
                   type="button"
                   onClick={handleRecordPayment}
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#C2410C] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#9A3412]"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#FCAF3B] px-4 py-2 text-xs font-semibold text-[#171412] transition-colors hover:bg-[#D99520]"
                 >
                   <CreditCard className="h-4 w-4" aria-hidden="true" />
                   <span>
@@ -614,10 +614,10 @@ export function InteractiveWorkflowsSection({
             <div className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#171412] p-7 lg:col-span-6">
               <div>
                 <div className="flex items-center justify-between">
-                  <p className="text-xs font-semibold tracking-wide text-[#FB923C]">
+                  <p className="text-xs font-semibold tracking-wide text-[#FCAF3B]">
                     People &amp; Attendance (HRMS)
                   </p>
-                  <QrCode className="h-5 w-5 text-[#F97316]" aria-hidden="true" />
+                  <QrCode className="h-5 w-5 text-[#FCAF3B]" aria-hidden="true" />
                 </div>
                 <h3 className="mt-2 text-2xl font-bold tracking-tight text-white">
                   Employee records and QR-based attendance.
@@ -658,8 +658,8 @@ export function InteractiveWorkflowsSection({
                     onClick={() => setQrCheckedIn((prev) => !prev)}
                     className={`rounded-xl px-4 py-2 text-xs font-semibold transition-colors ${
                       qrCheckedIn
-                        ? 'border border-[#F97316]/50 bg-[#EA580C]/20 text-[#FDBA74]'
-                        : 'bg-[#C2410C] text-white hover:bg-[#9A3412]'
+                        ? 'border border-[#FCAF3B]/50 bg-[#FCAF3B]/20 text-[#FFD58A]'
+                        : 'bg-[#FCAF3B] text-[#171412] hover:bg-[#D99520]'
                     }`}
                   >
                     {qrCheckedIn ? 'Checked In (Undo)' : 'Simulate QR Scan'}
@@ -679,10 +679,10 @@ export function InteractiveWorkflowsSection({
             <div className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#171412] p-7 lg:col-span-5">
               <div>
                 <div className="flex items-center justify-between">
-                  <p className="text-xs font-semibold tracking-wide text-[#FB923C]">
+                  <p className="text-xs font-semibold tracking-wide text-[#FCAF3B]">
                     Multi-Branch Management
                   </p>
-                  <Building2 className="h-5 w-5 text-[#F97316]" aria-hidden="true" />
+                  <Building2 className="h-5 w-5 text-[#FCAF3B]" aria-hidden="true" />
                 </div>
                 <h3 className="mt-2 text-2xl font-bold tracking-tight text-white">
                   One connected view across your locations.
@@ -703,7 +703,7 @@ export function InteractiveWorkflowsSection({
                 <button
                   type="button"
                   onClick={() => onDiscussWorkflow('Multi-Branch Operations')}
-                  className="text-sm font-semibold text-[#FB923C] hover:text-[#FDBA74]"
+                  className="text-sm font-semibold text-[#FCAF3B] hover:text-[#FFD58A]"
                 >
                   Discuss multi-branch rollout →
                 </button>
@@ -728,7 +728,7 @@ export function InteractiveWorkflowsSection({
                       onClick={() => setSelectedBranchId(branch.id)}
                       className={`rounded-2xl border p-4 text-left transition-colors ${
                         active
-                          ? 'border-[#EA580C] bg-[#EA580C]/15'
+                          ? 'border-[#FCAF3B] bg-[#FCAF3B]/15'
                           : 'border-white/10 bg-[#0C0A09] hover:border-white/30'
                       }`}
                     >
@@ -742,12 +742,12 @@ export function InteractiveWorkflowsSection({
               <div className="mt-5 rounded-2xl border border-white/10 bg-[#0C0A09] p-5">
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
                   <span className="text-sm font-semibold text-white">{activeBranch.name}</span>
-                  <span className="text-xs text-[#FB923C]">{activeBranch.focus}</span>
+                  <span className="text-xs text-[#FCAF3B]">{activeBranch.focus}</span>
                 </div>
                 <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
                   <div>
                     <p className="text-xs text-stone-400">Daily activity</p>
-                    <p className="mt-1 font-mono text-base font-semibold tabular-nums text-[#FDBA74]">
+                    <p className="mt-1 font-mono text-base font-semibold tabular-nums text-[#FFD58A]">
                       {activeBranch.salesVolume}
                     </p>
                   </div>

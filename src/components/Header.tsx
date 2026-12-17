@@ -27,9 +27,9 @@ export function Header({ onRequestDemo }: HeaderProps) {
         {/* Zone 1: Single-line Brand Wordmark */}
         <a
           href="#top"
-          className="font-[family-name:var(--font-display)] text-2xl font-bold tracking-tight text-[#171412] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C2410C]"
+          className="font-[family-name:var(--font-display)] text-2xl font-bold tracking-tight text-[#171412] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9A5B00]"
         >
-          AiMS<span className="text-[#EA580C]">.</span>
+          AiMS<span className="text-[#FCAF3B]">.</span>
         </a>
 
         {/* Zone 2: 5 concise single-line text links */}
@@ -41,7 +41,7 @@ export function Header({ onRequestDemo }: HeaderProps) {
             <a
               key={link.href}
               href={link.href}
-              className="whitespace-nowrap shrink-0 py-1 transition-colors duration-150 hover:text-[#C2410C] hover:underline hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C2410C]"
+              className="whitespace-nowrap shrink-0 py-1 transition-colors duration-150 hover:text-[#9A5B00] hover:underline hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9A5B00]"
             >
               {link.label}
             </a>
@@ -53,7 +53,7 @@ export function Header({ onRequestDemo }: HeaderProps) {
           <button
             type="button"
             onClick={onRequestDemo}
-            className="hidden sm:inline-flex items-center justify-center rounded-xl bg-[#C2410C] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#9A3412] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C2410C]"
+            className="hidden sm:inline-flex items-center justify-center rounded-xl bg-[#FCAF3B] px-4 py-2 text-sm font-semibold text-[#171412] whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#D99520] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9A5B00]"
           >
             Request a Demo
           </button>
@@ -62,7 +62,7 @@ export function Header({ onRequestDemo }: HeaderProps) {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#E7E5E4] text-[#171412] md:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C2410C]"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#E7E5E4] text-[#171412] md:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9A5B00]"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -78,7 +78,7 @@ export function Header({ onRequestDemo }: HeaderProps) {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className="py-1.5 text-sm font-medium text-[#44403C] hover:text-[#C2410C]"
+                className="py-1.5 text-sm font-medium text-[#44403C] hover:text-[#9A5B00]"
               >
                 {link.label}
               </a>
@@ -86,7 +86,7 @@ export function Header({ onRequestDemo }: HeaderProps) {
             <button
               type="button"
               onClick={handleMobileAction}
-              className="mt-2 inline-flex w-full items-center justify-center rounded-xl bg-[#C2410C] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#9A3412]"
+              className="mt-2 inline-flex w-full items-center justify-center rounded-xl bg-[#FCAF3B] px-4 py-2.5 text-sm font-semibold text-[#171412] transition-colors hover:bg-[#D99520]"
             >
               Request a Demo
             </button>

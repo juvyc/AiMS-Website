@@ -49,7 +49,7 @@ export function IndustriesAndAdvantageSection({
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-5">
-              <p className="text-xs font-semibold tracking-wide text-[#C2410C]">
+              <p className="text-xs font-semibold tracking-wide text-[#9A5B00]">
                 Connected Operations
               </p>
               <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-[#171412] sm:text-4xl">
@@ -62,7 +62,7 @@ export function IndustriesAndAdvantageSection({
               <button
                 type="button"
                 onClick={onDiscussAims}
-                className="mt-7 inline-flex items-center gap-2 rounded-xl bg-[#C2410C] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#9A3412]"
+                className="mt-7 inline-flex items-center gap-2 rounded-xl bg-[#FCAF3B] px-5 py-2.5 text-sm font-semibold text-[#171412] transition-colors hover:bg-[#D99520]"
               >
                 <span>Ask about AiMS</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -72,7 +72,7 @@ export function IndustriesAndAdvantageSection({
             <div className="grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-[#E7E5E4] bg-[#E7E5E4] sm:grid-cols-3 lg:col-span-7">
               {CONNECTED_CHAIN.map((item) => (
                 <div key={item.step} className="bg-[#FAFAF9] p-6">
-                  <span className="font-mono text-sm font-semibold text-[#C2410C]">
+                  <span className="font-mono text-sm font-semibold text-[#9A5B00]">
                     {item.step}
                   </span>
                   <h3 className="mt-4 text-lg font-bold text-[#171412]">{item.title}</h3>
@@ -88,7 +88,7 @@ export function IndustriesAndAdvantageSection({
       <section id="industries" className="scroll-mt-20 bg-[#FAFAF9] py-20 lg:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold tracking-wide text-[#C2410C]">Who AiMS Is For</p>
+            <p className="text-xs font-semibold tracking-wide text-[#9A5B00]">Who AiMS Is For</p>
             <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-[#171412] sm:text-4xl">
               Built around how real teams operate.
             </h2>
@@ -104,14 +104,14 @@ export function IndustriesAndAdvantageSection({
                 key={profile.title}
                 type="button"
                 onClick={() => handleIndustryClick(profile.workflowTarget)}
-                className="group flex flex-col justify-between bg-white p-7 text-left transition-colors duration-150 hover:bg-[#FFF7ED] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#C2410C]"
+                className="group flex flex-col justify-between bg-white p-7 text-left transition-colors duration-150 hover:bg-[#FFF9ED] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#9A5B00]"
               >
                 <div>
-                  <p className="text-xs font-semibold text-[#C2410C]">{profile.kicker}</p>
+                  <p className="text-xs font-semibold text-[#9A5B00]">{profile.kicker}</p>
                   <h3 className="mt-2 text-xl font-bold text-[#171412]">{profile.title}</h3>
                   <p className="mt-3 text-sm leading-6 text-[#57534E]">{profile.description}</p>
                 </div>
-                <span className="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-[#171412] group-hover:text-[#C2410C]">
+                <span className="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-[#171412] group-hover:text-[#9A5B00]">
                   <span>Preview workflow</span>
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </span>
@@ -122,7 +122,7 @@ export function IndustriesAndAdvantageSection({
           {/* Reporting & The AiMS Advantage */}
           <div className="mt-16 grid grid-cols-1 gap-10 border-t border-[#E7E5E4] pt-16 lg:grid-cols-12">
             <div className="lg:col-span-6">
-              <p className="text-xs font-semibold tracking-wide text-[#C2410C]">
+              <p className="text-xs font-semibold tracking-wide text-[#9A5B00]">
                 Reporting &amp; Insights
               </p>
               <h3 className="mt-2 text-2xl font-bold tracking-tight text-[#171412] sm:text-3xl">
@@ -147,7 +147,7 @@ export function IndustriesAndAdvantageSection({
             </div>
 
             <div className="lg:col-span-6">
-              <p className="text-xs font-semibold tracking-wide text-[#C2410C]">
+              <p className="text-xs font-semibold tracking-wide text-[#9A5B00]">
                 The AiMS Advantage
               </p>
               <h3 className="mt-2 text-2xl font-bold tracking-tight text-[#171412] sm:text-3xl">
@@ -159,7 +159,7 @@ export function IndustriesAndAdvantageSection({
                     key={adv.number}
                     className="flex items-start gap-4 rounded-2xl border border-[#E7E5E4] bg-white p-5"
                   >
-                    <span className="font-mono text-sm font-semibold text-[#C2410C]">
+                    <span className="font-mono text-sm font-semibold text-[#D99520]">
                       {adv.number}
                     </span>
                     <div>

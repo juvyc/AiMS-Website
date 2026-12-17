@@ -47,11 +47,11 @@ export function HeroSection({ onSelectWorkflow, onDiscussAims }: HeroSectionProp
           aria-hidden="true"
           className="absolute inset-0 flex items-center justify-center bg-[#171412]"
         >
-          <Layers className="h-16 w-16 text-[#F97316]/25" />
+          <Layers className="h-16 w-16 text-[#FCAF3B]/25" />
         </div>
       )}
 
-      {/* Measured Contrast Scrims for High Legibility + Warm Orange Atmospheric Tint */}
+      {/* Measured Contrast Scrims for High Legibility + #FCAF3B Atmospheric Warmth */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0C0A09]/95 via-[#0C0A09]/80 to-[#0C0A09]/45"
@@ -62,18 +62,18 @@ export function HeroSection({ onSelectWorkflow, onDiscussAims }: HeroSectionProp
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_18%_25%,rgba(234,88,12,0.16),transparent)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_18%_25%,rgba(252,175,59,0.14),transparent)]"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         {/* Main Hero Content Grid Over Background */}
         <div className="grid grid-cols-1 items-end gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7">
-            <p className="text-xs font-semibold tracking-wide text-[#FB923C]">
+            <p className="text-xs font-semibold tracking-wide text-[#FCAF3B]">
               Advance Integrated Management System · By Awonsa
             </p>
             <h1 className="mt-4 max-w-2xl text-[clamp(2.5rem,4.8vw,4.25rem)] font-bold leading-[1.03] tracking-tight text-white">
-              One system. <span className="text-[#FB923C]">Your entire business.</span>
+              One system. <span className="text-[#FCAF3B]">Your entire business.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-7 text-stone-200 sm:text-lg sm:leading-8">
               AiMS connects Point of Sale, inventory, purchasing, restaurant kitchen workflows,
@@ -86,14 +86,14 @@ export function HeroSection({ onSelectWorkflow, onDiscussAims }: HeroSectionProp
               <button
                 type="button"
                 onClick={onDiscussAims}
-                className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#FB923C]/50 bg-[#C2410C] px-6 py-3.5 text-sm font-semibold text-white whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#9A3412] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FB923C]"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#FCAF3B] px-6 py-3.5 text-sm font-semibold text-[#171412] whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#D99520] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FCAF3B]"
               >
                 <span>Discuss AiMS</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
               <a
                 href="#modules"
-                className="inline-flex items-center justify-center rounded-xl border border-white/25 bg-[#171412]/70 px-5 py-3.5 text-sm font-semibold text-white backdrop-blur-md whitespace-nowrap shrink-0 transition-colors duration-150 hover:border-[#FB923C] hover:bg-[#171412]/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FB923C]"
+                className="inline-flex items-center justify-center rounded-xl border border-white/25 bg-[#171412]/70 px-5 py-3.5 text-sm font-semibold text-white backdrop-blur-md whitespace-nowrap shrink-0 transition-colors duration-150 hover:border-[#FCAF3B] hover:bg-[#171412]/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FCAF3B]"
               >
                 Explore Features
               </a>
@@ -104,7 +104,7 @@ export function HeroSection({ onSelectWorkflow, onDiscussAims }: HeroSectionProp
           <div className="lg:col-span-5">
             <div className="rounded-2xl border border-white/15 bg-[#171412]/80 p-6 backdrop-blur-md sm:p-7">
               <div className="flex items-center justify-between border-b border-white/10 pb-3.5">
-                <p className="text-xs font-semibold tracking-wide text-[#FB923C]">
+                <p className="text-xs font-semibold tracking-wide text-[#FCAF3B]">
                   Connected Business Flow
                 </p>
                 <span className="font-mono text-xs text-stone-300">
@@ -114,7 +114,7 @@ export function HeroSection({ onSelectWorkflow, onDiscussAims }: HeroSectionProp
               <div className="mt-4 divide-y divide-white/10">
                 {HERO_SYNC_CHAIN.map((node) => (
                   <div key={node.step} className="flex items-start gap-4 py-3.5 first:pt-1 last:pb-0">
-                    <span className="font-mono text-xs font-semibold text-[#F97316]">
+                    <span className="font-mono text-xs font-semibold text-[#FCAF3B]">
                       {node.step}
                     </span>
                     <div>
@@ -135,19 +135,19 @@ export function HeroSection({ onSelectWorkflow, onDiscussAims }: HeroSectionProp
               key={item.label}
               type="button"
               onClick={() => handleStripClick(item.targetSection, item.workflowTab)}
-              className="group flex flex-col justify-between bg-[#0C0A09]/75 p-5 text-left transition-colors duration-150 hover:bg-[#EA580C]/20 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#FB923C] sm:p-6"
+              className="group flex flex-col justify-between bg-[#0C0A09]/75 p-5 text-left transition-colors duration-150 hover:bg-[#FCAF3B]/15 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#FCAF3B] sm:p-6"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <span className="font-mono text-xs font-semibold text-[#FB923C]">
+                  <span className="font-mono text-xs font-semibold text-[#FCAF3B]">
                     0{idx + 1}
                   </span>
                   <ArrowRight
-                    className="h-4 w-4 shrink-0 text-stone-400 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-[#FB923C]"
+                    className="h-4 w-4 shrink-0 text-stone-400 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-[#FCAF3B]"
                     aria-hidden="true"
                   />
                 </div>
-                <p className="mt-2.5 text-base font-bold text-white group-hover:text-[#FDBA74]">
+                <p className="mt-2.5 text-base font-bold text-white group-hover:text-[#FFD58A]">
                   {item.label}
                 </p>
               </div>
